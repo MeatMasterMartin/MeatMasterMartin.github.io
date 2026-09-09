@@ -1,0 +1,12 @@
+body {
+  background-color: rgb(255, 246, 147);
+}
+
+h1 {
+  color: black;
+  margin-left: 20px;
+}
+
+nav {
+    display: flex-grow;
+}
