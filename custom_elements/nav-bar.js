@@ -1,7 +1,7 @@
 // from https://www.reddit.com/r/Frontend/comments/v2lqvv/begginer_question_how_to_write_reusable_part_of_a/
 
-const navbar = document.createElement("nav-bar");
-navbar.innerHTML = `
+const template = document.createElement("template");
+template.innerHTML = `
     <nav>
 
     <a href="./index.html">home</a> |
@@ -12,13 +12,12 @@ navbar.innerHTML = `
 `;
 
 class NavBar extends HTMLElement {
-    constructor() {
-        super();
+  constructor() {
+    super();
 
-        const clone = navbar.content.cloneNode(true);
-        this.appendChild(clone);
-    }
-
+    const clone = template.content.cloneNode(true);
+    this.appendChild(clone);
+  }
 }
 
-window.customElements.define("nav-bar", NavBar);
+customElements.define("nav-bar", NavBar);
