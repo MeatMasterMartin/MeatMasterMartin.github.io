@@ -5,41 +5,59 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Martin J - Home</title>
-    <style>
-      body {
-        font-family: Arial, Helvetica, sans-serif;
-      }
-    </style>
     <script defer src="./custom_elements/nav-bar.js"></script>
+    <script defer src="./custom_elements/info-card.js"></script>
   </head>
-  <body>
+  <body style="margin: 0">
     <main>
-      <header>
-        <h1>Martin Jörgensen</h1>
-      </header>
+      <header>MartinJörgensen.com</header>
 
       <nav-bar></nav-bar>
 
-      <section>
-        <h2>Who am I?</h2>
-        <p>
-          Chalmers Graduate with a B.sc., Computer science as major,
-          Cybersecurity as minor. I need a job.
-        </p>
-      </section>
+      <div class="container">
+        <!-- LEFT SECTION -->
+        <section style="width: 40%">
+          <h2>Martin Jörgensen</h2>
+          <div class="container">
+            <img
+              src="media-assets/IMG_0779Colour-cropped.jpg"
+              width="200px"
+              height="200px"
+            />
+            <info-card></info-card>
+            <!--
+            <p style="padding: 10px">
+              Chalmers Graduate with a B.sc., Computer science as major,
+              Cybersecurity as minor. I need a job.
+            </p>
+            -->
+          </div>
+          <article id="contacts">
+            <h3>Contacting Martin</h3>
+            <div style="margin-bottom: 5px" id="contacts-content">
+              <address>
+                <ul>
+                  <li>
+                    <a href="https://github.com/MeatMasterMartin">github</a>
+                  </li>
+                  <li>jorgensen.m.martin@gmail.com</li>
+                  <li>
+                    <a
+                      href="https://www.linkedin.com/in/martin-j%C3%B6rgensen-9263a439b/"
+                      >linkedin</a
+                    >
+                  </li>
+                </ul>
+              </address>
+            </div>
+          </article>
+        </section>
 
-      <aside>
-        <ul>
-          <li><a href="https://github.com/MeatMasterMartin">github</a></li>
-          <li>jorgensen.m.martin@gmail.com</li>
-          <li>
-            <a
-              href="https://www.linkedin.com/in/martin-j%C3%B6rgensen-9263a439b/"
-              >linkedin</a
-            >
-          </li>
-        </ul>
-      </aside>
+        <!-- RIGHT SECTION -->
+        <section>
+          <p>boogey</p>
+        </section>
+      </div>
 
       <footer></footer>
     </main>

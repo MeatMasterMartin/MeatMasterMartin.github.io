@@ -2,6 +2,40 @@
 
 const template = document.createElement("template");
 template.innerHTML = `
+    <style>
+
+      nav {
+        display: flex-grow;
+        background-color: rgb(126, 167, 255);
+        color: white;
+        padding: 10px;
+      }
+        
+      a:link {
+        color: white;
+        background-color: transparent;
+        text-decoration: none;
+      }
+
+      a:visited {
+        color: white;
+        background-color: transparent;
+        text-decoration: none;
+      }
+
+      a:hover {
+        color: white;
+        background-color: transparent;
+        text-decoration: underline;
+      }
+
+      a:active {
+        color: white;
+        background-color: transparent;
+        text-decoration: underline;
+      }
+    </style>
+
     <nav>
 
     <a href="./index.html">home</a> |
@@ -15,8 +49,8 @@ class NavBar extends HTMLElement {
   constructor() {
     super();
 
-    const clone = template.content.cloneNode(true);
-    this.appendChild(clone);
+    const shadow = this.attachShadow({ mode: "open" });
+    shadow.append(template.content.cloneNode(true));
   }
 }
 
