@@ -6,7 +6,6 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Martin J - Home</title>
     <script defer src="./custom_elements/nav-bar.js"></script>
-    <script defer src="./custom_elements/info-card.js"></script>
   </head>
   <body style="margin: 0">
     <main>
@@ -24,7 +23,9 @@
               width="200px"
               height="200px"
             />
-            <info-card></info-card>
+            <p id="info-card" style="padding-left: 10px">
+              Male 28 y.o. Göteborg VÄSTRA GÖTALAND Sverige
+            </p>
             <!--
             <p style="padding: 10px">
               Chalmers Graduate with a B.sc., Computer science as major,
@@ -54,8 +55,11 @@
         </section>
 
         <!-- RIGHT SECTION -->
-        <section>
-          <p>boogey</p>
+        <section style="display: flex; flex-direction: column">
+          <div style="background-color: orange">
+            <h3 style="margin: 0px">About me</h3>
+          </div>
+          <p style="font-weight: bolder">blah balh</p>
         </section>
       </div>
 
