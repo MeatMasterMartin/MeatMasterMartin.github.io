@@ -55,6 +55,8 @@ img {
   border-top: solid burlywood;
   border-bottom: solid burlywood;
   padding: 20px;
+  margin: auto;
+
   h4 {
     margin-top: 0px;
     text-align: left;
@@ -78,6 +80,8 @@ img {
   padding: 0;
   border: 4px solid rgb(255, 172, 105);
   border-radius: 10px;
+  max-width: 400px;
+  margin: auto;
 
   h4 {
     margin-block-start: 0px;
