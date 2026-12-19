@@ -1,20 +1,25 @@
 <!doctype html>
 <html lang="en">
   <head>
-    <link rel="stylesheet" href="mystyle.css" />
+    <link rel="stylesheet" href="./mystyle.css" />
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Martin J - Projects</title>
-    <script defer src="./custom_elements/nav-bar.js"></script>
   </head>
   <body>
     <h1 style="margin-left: 30px">Martin Jörgensen</h1>
-    <nav-bar></nav-bar>
+    <nav class="custom-navbar">
+
+      <a href="./index.html">home</a> |
+      <a href="./projects-overview.html">projects</a> |
+      <a href="./philosophy.html">philosophy</a>
+
+    </nav>
     <main style="display: flex; flex-direction: column; align-items: center">
       <p style="padding-bottom: 10px; width: 75%">
         This page features projects I'm actively working on, am planning to work
         on, or straight up fillers to make my life seem busier than it actually
-        is. You'll find details of each project on their github page. Enjoy!
+        is. You'll find write-ups, github links, and details of each project on their own pages. Enjoy!
       </p>
       <article class="project">
         <h2>Stockbot 3000</h2>
@@ -29,15 +34,17 @@
         </p>
         <i style="color:grey;">link to github project coming soon</i>
       </article>
-      <article class="project">
-        <h2>Robot Arm</h2>
-        <p>
+
+      <!-- making the project cards as links seems to work -->
+      <a href="./projects/robot-arm.html" class="project">
+        <h2 style="color: black;">Robot Arm</h2>
+        <p style="color: black;">
           The classic. The coolest robot of them all, and a pure representation
           of the human species: the versatile arm with its many tools. This is
           both a software and a hardware based project.
         </p>
-        <a href="https://github.com/MeatMasterMartin/Robot-Controller-Simulation"><b><i style="color: darkgreen;">link to github project</i></b></a>
-      </article>
+        <b><i style="color:green;">link to write-up</i></b>
+      </a>
       <!--
       <article class="project">
         <h2>Handsfree Kegels</h2>
